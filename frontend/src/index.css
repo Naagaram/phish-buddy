@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #e8f2ff;
+  background: radial-gradient(circle at 20% 20%, #11304f 0%, #07121f 45%, #04080f 100%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.glass {
+  background: linear-gradient(145deg, rgba(16, 36, 56, 0.7), rgba(10, 22, 35, 0.72));
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(85, 214, 255, 0.25);
+}
+
+.pulse-dot {
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); opacity: 0.55; }
+  60% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.55; }
+}
